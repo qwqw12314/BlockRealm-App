@@ -1,15 +1,13 @@
-{
-  "appName": "方块世界",
-  "packageName": "com.milmi.blockrealm",
-  "versionName": "1.0.0",
-  "versionCode": 1,
-  "entry": "index.html",
-  "icon": "appIcon.png",
-  "orientation": "auto",
-  "fullscreen": true,
-  "keepScreenOn": true,
-  "enableJavaScript": true,
-  "localStorage": true,
-  "offlineMode": false,
-  "homePage": "index.html"
-}
+appName=方块世界
+packageName=com.milmi.blockrealm
+versionName=1.0.0
+versionCode=1
+entry=index.html
+icon=appIcon.png
+orientation=auto
+fullscreen=false
+keepScreenOn=true
+enableJavaScript=true
+localStorage=true
+offlineMode=true
+homePage=index.html
